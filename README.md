@@ -1,12 +1,12 @@
 # 🌱 DB Seeder
 
-A Node.js CLI tool that connects to your database, lets you pick tables interactively, and seeds them with realistic fake data — automatically inferred from column names and types.
+A Node.js CLI tool that connects to your database, lets you pick tables interactively, and seeds them with realistic fake data, automatically inferred from column names and types.
 
 ---
 
 ## Features
 
-- **Multi-table selection** — choose one or more tables from a menu
+- **Multi-table selection** - choose one or more tables from a menu
 - **Smart data generation** — column names like `email`, `phone`, `slug`, `price`, `year`, `category`, `tags` all produce context-aware values
 - **JSON array support** — `tags`, `tech_stack`, `outcomes`, `skills` columns get proper JSON arrays, not placeholder objects
 - **Rich-text / Quill support** — detects `LONGTEXT` / `MEDIUMTEXT` columns and optionally generates Quill-compatible HTML (headings, paragraphs, bold, lists)
